@@ -1,0 +1,8 @@
+case,entry_count,north_count,south_count,north45_frame,south45_frame,north_lamp,south_lamp,beacon
+packed,6,27,27,171,164,8.02,8.02,8.02
+intact,6,27,27,171,164,8.02,8.02,8.02
+rest,0,0,0,,,0.02,0.02,0.02
+fork,5,27,27,194,189,8.02,8.02,8.02
+gap,4,0,0,,,0.02,0.02,0.02
+north,6,12,27,,164,0.02,8.02,0.02
+south,6,27,12,172,,8.02,0.02,0.02
